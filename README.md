@@ -11,6 +11,9 @@ Guam, USA
 **→ [start-here](https://github.com/ram133/start-here)**  
 Free AI newsletter, free tools, free automation patterns, free starters. Zero cost entry point into the whole ecosystem.
 
+**→ [Digital Factory](https://github.com/ram133/digital_factory)**  
+Master hub, live product catalog, productized services, and the free-to-paid engine.
+
 ---
 
 ## Contact & Payment
@@ -19,8 +22,9 @@ Free AI newsletter, free tools, free automation patterns, free starters. Zero co
 |--------|---------|
 | **Phone / Signal** | +1 (671) 685-9138 · +1 (671) 456-6963 |
 | **Email** | 3659745@gmail.com · crh2509@icloud.com · crh2123@icloud.com |
-| **Website** | [ray.services](https://ray.services) |
+| **Website** | [ray.services](https://www.ray.services) |
 | **PayPal** | crh2123@icloud.com |
+| **GitHub Sponsors** | [sponsors/ram133](https://github.com/sponsors/ram133) |
 | **Live 1-on-1** | $1 / minute — AI automation, agents, prompt engineering |
 
 All payments go directly to Ray.
@@ -33,6 +37,7 @@ All payments go directly to Ray.
 
 | Product | Description | Link |
 |---------|-------------|------|
+| **Digital Factory** | Master hub + free-to-paid product engine | [Live](https://ram133.github.io/digital_factory/) · [Repo](https://github.com/ram133/digital_factory) |
 | **Start Here** | Free resources & growth funnel | [Repo](https://github.com/ram133/start-here) |
 | **Services** | Live AI automation, agents & prompt engineering | [Repo](https://github.com/ram133/services) |
 | **Automation** | Reusable GitHub Actions & self-running systems | [Repo](https://github.com/ram133/automation) |
@@ -44,7 +49,6 @@ All payments go directly to Ray.
 | **Workspace CLI** | Google Workspace in one CLI | [Live](https://ram133.github.io/cli/) |
 | **Micro SaaS Kit** | Launch a paid product in days | [Live](https://ram133.github.io/micro-saas-kit/) |
 | **Simple IPN** | Sell digital downloads via PayPal | [Live](https://ram133.github.io/simple-ipn/) |
-| **Digital Factory** | Ship digital products on repeat | [Live](https://ram133.github.io/digital_factory/) |
 | **Template Store** | Digital templates ready to sell | [Live](https://ram133.github.io/template-store/) |
 | **Agent** | Personal AI agent that ships work | [Live](https://ram133.github.io/agent/) |
 | **AgentDB** | Memory & state for AI agents | [Live](https://ram133.github.io/agentdb/) |
