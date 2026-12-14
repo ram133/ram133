@@ -15,7 +15,13 @@ Free AI newsletter, free tools, free automation patterns, free starters. Zero-co
 Master hub, live product catalog, productized services, and the free-to-paid engine.
 
 **→ [Growth & Monetization Playbook](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md)**  
-Complete free-only system for increasing stars, traffic, and revenue. Updated Dec 2026.
+Complete free-only system for increasing stars, traffic, and revenue.
+
+**→ [Daily Growth Status](https://github.com/ram133/digital_factory/blob/main/GROWTH_STATUS.md)**  
+Live stars / watchers of all flagships — auto-updated every morning (ChST) by free GitHub Actions.
+
+**→ [Recommended Topics](https://github.com/ram133/digital_factory/blob/main/TOPICS.md)**  
+Ready-to-use free topic lists for every flagship (highest remaining discoverability lever).
 
 ---
 
