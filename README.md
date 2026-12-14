@@ -15,11 +15,11 @@ Free AI newsletter, free tools, free automation patterns, free starters. Zero-co
 Master hub, live product catalog, productized services, and the free-to-paid engine.
 
 **→ [Growth & Monetization Playbook](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md)**  
-Complete free-only system for increasing stars, traffic, and revenue.
+Complete free-only system for increasing stars, traffic, and revenue. Updated Dec 2026.
 
 ---
 
-## Highest-Leverage Free Projects
+## Highest-Leverage Free Projects (Star These)
 
 | Project | Why it matters | Link |
 |---------|----------------|------|
@@ -28,9 +28,9 @@ Complete free-only system for increasing stars, traffic, and revenue.
 | **Flex AI** | Personal AI leverage system | [flex-ai](https://github.com/ram133/flex-ai) |
 | **GROK** | Personal AI Agent Toolkit | [Live](https://ram133.github.io/GROK/) · [Repo](https://github.com/ram133/GROK) |
 | **Cross-Post Automation** | Post once → publish everywhere | [Repo](https://github.com/ram133/cross-post-automation) |
-| **Product / Micro-SaaS Kits** | Build and monetize digital products | [product-kit](https://github.com/ram133/product-kit) · [micro-saas-kit](https://github.com/ram133/micro-saas-kit) |
+| **Ethical Hacking Classes** | Free curriculum + resources | [Repo](https://github.com/ram133/ethical-hacking-classes) |
 
-**Star the ones that help you. Watch NEWS for free daily issues.**
+**Star the ones that help you. Watch NEWS for free daily issues. Join the affiliate bot.**
 
 ---
 
