@@ -1,6 +1,6 @@
 # Clifford Ray Hackett · ram133
 
-**Building real products with Grok.**
+**Building real products with Grok — free infrastructure only.**
 
 Guam, USA
 
@@ -9,10 +9,28 @@ Guam, USA
 ## Start Here (Everything Free)
 
 **→ [start-here](https://github.com/ram133/start-here)**  
-Free AI newsletter, free tools, free automation patterns, free starters. Zero cost entry point into the whole ecosystem.
+Free AI newsletter, free tools, free automation patterns, free starters. Zero-cost entry point into the whole ecosystem.
 
 **→ [Digital Factory](https://github.com/ram133/digital_factory)**  
 Master hub, live product catalog, productized services, and the free-to-paid engine.
+
+**→ [Growth & Monetization Playbook](https://github.com/ram133/digital_factory/blob/main/GROWTH_PLAYBOOK.md)**  
+Complete free-only system for increasing stars, traffic, and revenue.
+
+---
+
+## Highest-Leverage Free Projects
+
+| Project | Why it matters | Link |
+|---------|----------------|------|
+| **Affiliates27bot** | Open-source Telegram affiliate/referral bot — free monetization engine | [Repo](https://github.com/ram133/Affiliates27bot) · [Bot](https://t.me/Affiliates27bot) |
+| **NEWS** | Free daily AI newsletter (auto 6 AM ChST) | [Repo](https://github.com/ram133/NEWS) · [Live](https://ram133.github.io/NEWS/) |
+| **Flex AI** | Personal AI leverage system | [flex-ai](https://github.com/ram133/flex-ai) |
+| **GROK** | Personal AI Agent Toolkit | [Live](https://ram133.github.io/GROK/) · [Repo](https://github.com/ram133/GROK) |
+| **Cross-Post Automation** | Post once → publish everywhere | [Repo](https://github.com/ram133/cross-post-automation) |
+| **Product / Micro-SaaS Kits** | Build and monetize digital products | [product-kit](https://github.com/ram133/product-kit) · [micro-saas-kit](https://github.com/ram133/micro-saas-kit) |
+
+**Star the ones that help you. Watch NEWS for free daily issues.**
 
 ---
 
@@ -46,25 +64,13 @@ All payments go directly to Ray.
 | **NEWS** | Free daily AI newsletter (6 AM ChST auto) | [Live](https://ram133.github.io/NEWS/) |
 | **CrossPost** | Post once, publish everywhere | [Live](https://ram133.github.io/cross-post-automation/) |
 | **Prompt Pack** | High-signal AI prompts | [Live](https://ram133.github.io/prompt-pack/) |
-| **Workspace CLI** | Google Workspace in one CLI | [Live](https://ram133.github.io/cli/) |
 | **Micro SaaS Kit** | Launch a paid product in days | [Live](https://ram133.github.io/micro-saas-kit/) |
-| **Simple IPN** | Sell digital downloads via PayPal | [Live](https://ram133.github.io/simple-ipn/) |
 | **Template Store** | Digital templates ready to sell | [Live](https://ram133.github.io/template-store/) |
 | **Agent** | Personal AI agent that ships work | [Live](https://ram133.github.io/agent/) |
 | **AgentDB** | Memory & state for AI agents | [Live](https://ram133.github.io/agentdb/) |
 | **API Vault** | Secrets & API key manager | [Live](https://ram133.github.io/api-vault/) |
-| **Browser Use** | Agents that control the browser | [Live](https://ram133.github.io/browser-use/) |
-| **GAS MicroSaaS** | Micro-SaaS on Apps Script | [Live](https://ram133.github.io/gas-microsaas/) |
-| **Web LLM Chat** | Browser-native AI chat | [Live](https://ram133.github.io/web-llm-chat/) |
-| **XActions** | X/Twitter automation toolkit | [Live](https://ram133.github.io/XActions/) |
-| **PicoClaw** | Tiny deployable automation | [Live](https://ram133.github.io/picoclaw/) |
-| **FemtoClaw** | World's smallest AI agent (ESP32) | [Live](https://ram133.github.io/femtoclaw/) |
-| **Rays Wallet** | Clean crypto wallet | [Live](https://ram133.github.io/rayswallet/) |
-| **RayCoin** | Branded utility token | [Live](https://ram133.github.io/raycoin/) |
 | **GuamCoin** | Regional digital currency | [Live](https://ram133.github.io/guamcoin/) |
-| **GYD** | Guam Guide directory | [Live](https://ram133.github.io/gyd/) |
-| **Vuemmerce** | Ecommerce template | [Live](https://ram133.github.io/vuemmerce/) |
-| **Oh My CLI** | Minimal code-agent CLI | [Live](https://ram133.github.io/oh-my-cli/) |
+| **Affiliates27bot** | Telegram affiliate / referral system | [Bot](https://t.me/Affiliates27bot) · [Repo](https://github.com/ram133/Affiliates27bot) |
 
 ---
 
@@ -76,4 +82,4 @@ All payments go directly to Ray.
 - No vaporware — every product has a working landing page and purpose
 - **All infrastructure used is free** (GitHub, GitHub Pages, GitHub Actions)
 
-**Star the repos you care about.** Shipping continuously.
+**Star the repos you care about.** Shipping continuously on free infrastructure only.
