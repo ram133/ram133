@@ -1,0 +1,64 @@
+<!-- https://ram133.github.io/ram133/hub_v5.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAM133 Interactive Hub v5</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 860px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+  .card { border: 1px solid #d0d7de; border-radius: 8px; padding: 1rem; margin-bottom: 1rem; }
+  .badge { display: inline-block; background: #dafbe1; color: #116329; padding: 0.2rem 0.6rem; border-radius: 999px; font-size: 0.85rem; font-weight: 600; }
+  button { background: #1f883d; color: #fff; border: none; border-radius: 6px; padding: 0.5rem 0.9rem; cursor: pointer; font-weight: 600; }
+  button:hover { background: #1a7f37; }
+  pre { background: #f6f8fa; padding: 0.75rem; border-radius: 6px; overflow-x: auto; font-size: 0.85rem; }
+  .pay { background: #f6f8fa; border-radius: 8px; padding: 1rem; margin-top: 1.5rem; }
+  footer { margin-top: 2rem; font-size: 0.9rem; color: #57606a; border-top: 1px solid #d0d7de; padding-top: 1rem; }
+</style>
+</head>
+<body>
+<h1>RAM133 Digital Software Factory — Hub v5</h1>
+<p><span class="badge">100% Free-Tier Stack</span> <span class="badge">CI Audited Every 12h</span></p>
+<p>Explore live open-source tools, inspect verified manifests in real time, and grab digital-only automation packs.</p>
+
+<div class="card">
+  <h2>Live Stack Proof & Instant Manifest Preview</h2>
+  <p>Click below to fetch live status directly from <code>status_v7.json</code> and verify active endpoints in your browser:</p>
+  <button id="checkBtn" type="button">Run Live Endpoint Probe</button>
+  <pre id="probeOut">Ready — click "Run Live Endpoint Probe" to verify live JSON manifest.</pre>
+</div>
+
+<div class="card">
+  <h2>Direct Entry Points</h2>
+  <ul>
+    <li><a href="https://ram133.github.io/ram133/bundle_v5.html">Digital Bundle v5 (Interactive Pack Preview)</a></li>
+    <li><a href="https://ram133.github.io/digital_factory/tools_catalog.html">Tools Catalog (Free Utilities)</a></li>
+    <li><a href="https://ram133.github.io/ram133/promo_pack_v4.md">Promo Pack v4</a></li>
+    <li><a href="https://ram133.github.io/ram133/status_v7.json">Status Manifest v7 (JSON)</a></li>
+    <li><a href="https://ram133.github.io/ram133/sitemap_v7.xml">Sitemap v7 (XML)</a></li>
+    <li><a href="https://ram133.github.io/ram133/links_v6.txt">Links Feed v6</a></li>
+  </ul>
+</div>
+
+<div class="pay">
+  <strong>Digital Packs & Direct Support ($9 Optional Digital Pack)</strong>
+  <p>PayPal: <a href="https://www.paypal.com/paypalme/crh2509">paypal.me/crh2509</a> | Signal MobileCoin: <code>Iknowme.08</code></p>
+</div>
+<footer>Clifford Ray Hackett | crh2509@icloud.com | 671-IKNOWME</footer>
+
+<script>
+document.getElementById("checkBtn").addEventListener("click", async () => {
+  const out = document.getElementById("probeOut");
+  out.textContent = "Fetching live status_v7.json...";
+  try {
+    const res = await fetch("https://ram133.github.io/ram133/status_v7.json", { cache: "no-store" });
+    const data = await res.json();
+    const count = Object.keys(data.endpoints || {}).length;
+    out.textContent = "LIVE HTTP " + res.status + " | Version: " + data.version + " | Verified Endpoints: " + count + " | Cost Tier: " + data.payments.cost_tier;
+  } catch (e) {
+    out.textContent = "Probe error: " + e.message;
+  }
+});
+</script>
+</body>
+</html>
