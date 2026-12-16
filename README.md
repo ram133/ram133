@@ -45,7 +45,7 @@ Ready-to-use free topic lists for every flagship (highest remaining discoverabil
 | Method | Details |
 |--------|---------|
 | **Phone / Signal** | +1 (671) 685-9138 · +1 (671) 456-6963 |
-| **Email** | 3659745@gmail.com · crh2509@icloud.com · crh2123@icloud.com |
+| **Email** | crh2509@icloud.com · crh2123@icloud.com |
 | **Website** | [ray.services](https://www.ray.services) |
 | **PayPal** | crh2123@icloud.com |
 | **GitHub Sponsors** | [sponsors/ram133](https://github.com/sponsors/ram133) |
