@@ -1,0 +1,64 @@
+# https://github.com/ram133
+name: Sync Public Repo Showcase
+
+on:
+  schedule:
+    - cron: "15 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-showcase:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate showcase.json from public ram133 repositories
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - << 'PY'
+          import json, urllib.request
+          from datetime import datetime, timezone
+
+          url = "https://api.github.com/users/ram133/repos?per_page=100&sort=updated"
+          req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json", "User-Agent": "ram133-showcase-bot"})
+          with urllib.request.urlopen(req, timeout=20) as resp:
+              repos = json.loads(resp.read().decode("utf-8"))
+
+          items = []
+          for r in repos:
+              if r.get("private") or r.get("fork"):
+                  continue
+              name = r["name"]
+              items.append({
+                  "name": name,
+                  "description": r.get("description") or f"Free open-source repository {name} by Clifford Ray Hackett",
+                  "repo_url": r["html_url"],
+                  "pages_url": f"https://ram133.github.io/{name}/",
+                  "updated_at": r.get("updated_at")
+              })
+
+          payload = {
+              "owner": "Clifford Ray Hackett",
+              "contact": {"email": "crh2509@icloud.com", "phone": "671-IKNOWME", "github": "ram133"},
+              "payments": {"paypal": "https://www.paypal.com/paypalme/crh2509", "signal_mobilecoin": "Iknowme.08", "digital_only": True, "cost_tier": "free-only"},
+              "generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "repo_count": len(items),
+              "repositories": items
+          }
+
+          with open("showcase.json", "w", encoding="utf-8") as f:
+              json.dump(payload, f, indent=2)
+          print(f"Wrote {len(items)} public repositories to showcase.json")
+          PY
+      - name: Commit and push showcase.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add showcase.json
+          if [ -n "$(git status --porcelain)" ]; then
+            git commit -m "Auto-sync public repo showcase.json via GitHub Actions"
+            git push
+          fi
