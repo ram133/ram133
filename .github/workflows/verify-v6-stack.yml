@@ -1,0 +1,42 @@
+# https://github.com/ram133
+name: Verify v6 Stack
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check v6 HTTP endpoints
+        run: |
+          set -e
+          URLS=(
+            "https://ram133.github.io/ram133/status_v6.json"
+            "https://ram133.github.io/ram133/hub_v4.html"
+            "https://ram133.github.io/ram133/bundle_v4.html"
+            "https://ram133.github.io/ram133/index_v4.html"
+            "https://ram133.github.io/ram133/index_v3.html"
+            "https://ram133.github.io/ram133/hub_v3.html"
+            "https://ram133.github.io/ram133/bundle_v3.html"
+            "https://ram133.github.io/ram133/promo_pack_v3.md"
+            "https://ram133.github.io/ram133/status_v5.json"
+            "https://ram133.github.io/ram133/sitemap_v6.xml"
+            "https://ram133.github.io/ram133/links_v5.txt"
+            "https://ram133.github.io/digital_factory/tools_catalog.html"
+          )
+          for u in "${URLS[@]}"; do
+            code=$(curl -s -m 15 --retry 2 --retry-delay 2 -o /dev/null -w "%{http_code}" -L "$u" || echo "ERR")
+            echo "$code -> $u"
+            test "$code" = "200"
+          done
+      - name: Check status_v6.json tokens
+        run: |
+          set -e
+          body=$(curl -s -m 15 --retry 2 --retry-delay 2 -L "https://ram133.github.io/ram133/status_v6.json")
+          for token in "crh2509" "Iknowme.08" "Clifford Ray Hackett" "671-IKNOWME" "hub_v4.html" "bundle_v4.html" "links_v5.txt" "sitemap_v6.xml"; do
+            echo "$body" | grep -q "$token"
+            echo "OK: $token"
+          done
