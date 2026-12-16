@@ -16,8 +16,13 @@ jobs:
           URLS=(
             "https://ram133.github.io/ram133/"
             "https://ram133.github.io/ram133/index.html"
+            "https://ram133.github.io/ram133/hub_v5.html"
+            "https://ram133.github.io/ram133/bundle_v5.html"
             "https://ram133.github.io/ram133/promo_pack_v4.md"
             "https://ram133.github.io/ram133/robots.txt"
+            "https://ram133.github.io/ram133/status_v8.json"
+            "https://ram133.github.io/ram133/sitemap_v8.xml"
+            "https://ram133.github.io/ram133/links_v7.txt"
             "https://ram133.github.io/ram133/status_v7.json"
             "https://ram133.github.io/ram133/sitemap_v7.xml"
             "https://ram133.github.io/ram133/links_v6.txt"
@@ -47,18 +52,18 @@ jobs:
             echo "$code -> $u"
             test "$code" = "200"
           done
-      - name: Check status_v7.json tokens
+      - name: Check status_v8.json tokens
         run: |
           set -e
           body=""
           for attempt in $(seq 1 12); do
-            body=$(curl -s -m 20 -L "https://ram133.github.io/ram133/status_v7.json" || true)
+            body=$(curl -s -m 20 -L "https://ram133.github.io/ram133/status_v8.json" || true)
             if echo "$body" | grep -q "crh2509"; then
               break
             fi
             sleep 5
           done
-          for token in "crh2509" "Iknowme.08" "Clifford Ray Hackett" "671-IKNOWME" "promo_pack_v4.md" "hub_v4.html" "bundle_v4.html" "links_v6.txt" "sitemap_v7.xml"; do
+          for token in "crh2509" "Iknowme.08" "Clifford Ray Hackett" "671-IKNOWME" "hub_v5.html" "bundle_v5.html" "links_v7.txt" "sitemap_v8.xml"; do
             echo "$body" | grep -q "$token"
             echo "OK: $token"
           done
