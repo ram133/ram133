@@ -1,0 +1,403 @@
+{
+  "owner": "Clifford Ray Hackett",
+  "contact": {
+    "email": "crh2509@icloud.com",
+    "phone": "671-IKNOWME",
+    "github": "ram133"
+  },
+  "payments": {
+    "paypal": "https://www.paypal.com/paypalme/crh2509",
+    "signal_mobilecoin": "Iknowme.08",
+    "digital_only": true,
+    "cost_tier": "free-only"
+  },
+  "generated_utc": "2026-12-16T01:32:30Z",
+  "repo_count": 55,
+  "repositories": [
+    {
+      "name": "max-git-system",
+      "description": "A GitHub\u2011native system that auto\u2011generates, organizes, and updates modular files using a single orchestrator script. Designed for speed, clarity, and zero\u2011friction workflows, it turns the repo into a self\u2011maintaining engine that builds and evolves its own structure.",
+      "repo_url": "https://github.com/ram133/max-git-system",
+      "pages_url": "https://ram133.github.io/max-git-system/",
+      "updated_at": "2026-12-16T00:11:19Z"
+    },
+    {
+      "name": "Affiliates27bot",
+      "description": "Telegram bot with affiliate program, referral system, and monetization features for @Affiliates27bot",
+      "repo_url": "https://github.com/ram133/Affiliates27bot",
+      "pages_url": "https://ram133.github.io/Affiliates27bot/",
+      "updated_at": "2026-12-16T00:11:03Z"
+    },
+    {
+      "name": ".github",
+      "description": "Free open-source repository .github by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/.github",
+      "pages_url": "https://ram133.github.io/.github/",
+      "updated_at": "2026-12-16T00:10:56Z"
+    },
+    {
+      "name": "gas-microsaas",
+      "description": "Free open-source repository gas-microsaas by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/gas-microsaas",
+      "pages_url": "https://ram133.github.io/gas-microsaas/",
+      "updated_at": "2026-12-16T00:01:46Z"
+    },
+    {
+      "name": "micro-saas-kit",
+      "description": "Free open-source repository micro-saas-kit by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/micro-saas-kit",
+      "pages_url": "https://ram133.github.io/micro-saas-kit/",
+      "updated_at": "2026-12-16T00:01:44Z"
+    },
+    {
+      "name": "template-store",
+      "description": "Free open-source repository template-store by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/template-store",
+      "pages_url": "https://ram133.github.io/template-store/",
+      "updated_at": "2026-12-16T00:01:43Z"
+    },
+    {
+      "name": "prompt-pack",
+      "description": "Free open-source repository prompt-pack by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/prompt-pack",
+      "pages_url": "https://ram133.github.io/prompt-pack/",
+      "updated_at": "2026-12-16T00:01:40Z"
+    },
+    {
+      "name": "ureport",
+      "description": "Free open-source repository ureport by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/ureport",
+      "pages_url": "https://ram133.github.io/ureport/",
+      "updated_at": "2026-12-16T00:01:38Z"
+    },
+    {
+      "name": "raygift",
+      "description": "Free open-source repository raygift by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/raygift",
+      "pages_url": "https://ram133.github.io/raygift/",
+      "updated_at": "2026-12-16T00:01:36Z"
+    },
+    {
+      "name": "getpay",
+      "description": "Get PAY",
+      "repo_url": "https://github.com/ram133/getpay",
+      "pages_url": "https://ram133.github.io/getpay/",
+      "updated_at": "2026-12-16T00:01:32Z"
+    },
+    {
+      "name": "digital_factory",
+      "description": "Free open-source repository digital_factory by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/digital_factory",
+      "pages_url": "https://ram133.github.io/digital_factory/",
+      "updated_at": "2026-12-16T00:01:31Z"
+    },
+    {
+      "name": "ram133",
+      "description": "Free open-source repository ram133 by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/ram133",
+      "pages_url": "https://ram133.github.io/ram133/",
+      "updated_at": "2026-12-16T00:01:29Z"
+    },
+    {
+      "name": "ethical-hacking-classes",
+      "description": "Comprehensive ethical hacking curriculum, resources, tools, labs, certifications, and learning roadmap for 2026. Educational website via GitHub Pages.",
+      "repo_url": "https://github.com/ram133/ethical-hacking-classes",
+      "pages_url": "https://ram133.github.io/ethical-hacking-classes/",
+      "updated_at": "2026-12-15T23:50:20Z"
+    },
+    {
+      "name": "flex-ai",
+      "description": "The fastest open-source system for building personal AI-powered influence, income streams, and real-world power. Daily automation + agents that turn attention into leverage.",
+      "repo_url": "https://github.com/ram133/flex-ai",
+      "pages_url": "https://ram133.github.io/flex-ai/",
+      "updated_at": "2026-12-15T23:50:11Z"
+    },
+    {
+      "name": "raylife",
+      "description": "Free open-source repository raylife by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/raylife",
+      "pages_url": "https://ram133.github.io/raylife/",
+      "updated_at": "2026-12-15T22:51:11Z"
+    },
+    {
+      "name": "start-here",
+      "description": "Free resources, AI newsletter, tools, and starting points from Ray. Zero cost entry into the ecosystem.",
+      "repo_url": "https://github.com/ram133/start-here",
+      "pages_url": "https://ram133.github.io/start-here/",
+      "updated_at": "2026-12-15T22:51:04Z"
+    },
+    {
+      "name": "automation",
+      "description": "Reusable GitHub Actions, scripts, and automation patterns for digital products, newsletters, and self-running systems. Built for the Ray ecosystem.",
+      "repo_url": "https://github.com/ram133/automation",
+      "pages_url": "https://ram133.github.io/automation/",
+      "updated_at": "2026-12-15T22:50:56Z"
+    },
+    {
+      "name": "GROK",
+      "description": "Personal AI Agent Toolkit \u2014 ship real automations, research, and content systems in minutes. Built to showcase what modern AI can actually deliver.",
+      "repo_url": "https://github.com/ram133/GROK",
+      "pages_url": "https://ram133.github.io/GROK/",
+      "updated_at": "2026-12-15T22:50:49Z"
+    },
+    {
+      "name": "services",
+      "description": "Ray Services \u2014 AI automation, agents, prompt engineering, and digital product systems. Live 1-on-1 sessions + productized offerings.",
+      "repo_url": "https://github.com/ram133/services",
+      "pages_url": "https://ram133.github.io/services/",
+      "updated_at": "2026-12-15T22:50:41Z"
+    },
+    {
+      "name": "bot3",
+      "description": "Free open-source repository bot3 by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/bot3",
+      "pages_url": "https://ram133.github.io/bot3/",
+      "updated_at": "2026-12-15T22:50:26Z"
+    },
+    {
+      "name": "store",
+      "description": "Digital products store \u2013 templates, data packs, prompt packs, and practical tools.",
+      "repo_url": "https://github.com/ram133/store",
+      "pages_url": "https://ram133.github.io/store/",
+      "updated_at": "2026-12-15T22:50:19Z"
+    },
+    {
+      "name": "census",
+      "description": "US Census 2010 Surname data - Rank, Count, Demographics. Digital datasets for sale.",
+      "repo_url": "https://github.com/ram133/census",
+      "pages_url": "https://ram133.github.io/census/",
+      "updated_at": "2026-12-15T22:50:12Z"
+    },
+    {
+      "name": "product-kit",
+      "description": "Starter kit for new digital products \u2014 includes monetization-ready README, FUNDING.yml, basic automation, and contact block. Clone and ship.",
+      "repo_url": "https://github.com/ram133/product-kit",
+      "pages_url": "https://ram133.github.io/product-kit/",
+      "updated_at": "2026-12-15T22:49:58Z"
+    },
+    {
+      "name": "ADA",
+      "description": "ADA mediation",
+      "repo_url": "https://github.com/ram133/ADA",
+      "pages_url": "https://ram133.github.io/ADA/",
+      "updated_at": "2026-12-15T22:49:51Z"
+    },
+    {
+      "name": "multi",
+      "description": "Free open-source repository multi by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/multi",
+      "pages_url": "https://ram133.github.io/multi/",
+      "updated_at": "2026-12-15T22:49:36Z"
+    },
+    {
+      "name": "social",
+      "description": "Free open-source repository social by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/social",
+      "pages_url": "https://ram133.github.io/social/",
+      "updated_at": "2026-12-15T22:49:28Z"
+    },
+    {
+      "name": "spectacular-showcase",
+      "description": "A spectacular demonstration of modern AI capabilities \u2014 built entirely by Grok to showcase reasoning, code generation, design, documentation, and end-to-end project delivery.",
+      "repo_url": "https://github.com/ram133/spectacular-showcase",
+      "pages_url": "https://ram133.github.io/spectacular-showcase/",
+      "updated_at": "2026-12-15T22:49:21Z"
+    },
+    {
+      "name": "site-core",
+      "description": "Free open-source repository site-core by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/site-core",
+      "pages_url": "https://ram133.github.io/site-core/",
+      "updated_at": "2026-12-15T22:49:14Z"
+    },
+    {
+      "name": "niche-directory",
+      "description": "Free open-source repository niche-directory by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/niche-directory",
+      "pages_url": "https://ram133.github.io/niche-directory/",
+      "updated_at": "2026-12-15T22:49:07Z"
+    },
+    {
+      "name": "gyd",
+      "description": "guam guide",
+      "repo_url": "https://github.com/ram133/gyd",
+      "pages_url": "https://ram133.github.io/gyd/",
+      "updated_at": "2026-12-15T22:49:00Z"
+    },
+    {
+      "name": "design-assets",
+      "description": "Free open-source repository design-assets by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/design-assets",
+      "pages_url": "https://ram133.github.io/design-assets/",
+      "updated_at": "2026-12-15T22:48:52Z"
+    },
+    {
+      "name": "audio-presets",
+      "description": "Free open-source repository audio-presets by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/audio-presets",
+      "pages_url": "https://ram133.github.io/audio-presets/",
+      "updated_at": "2026-12-15T22:48:45Z"
+    },
+    {
+      "name": "agentdb",
+      "description": "Free open-source repository agentdb by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/agentdb",
+      "pages_url": "https://ram133.github.io/agentdb/",
+      "updated_at": "2026-12-15T22:48:38Z"
+    },
+    {
+      "name": "asset-store",
+      "description": "Free open-source repository asset-store by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/asset-store",
+      "pages_url": "https://ram133.github.io/asset-store/",
+      "updated_at": "2026-12-15T22:48:31Z"
+    },
+    {
+      "name": "code-boilerplates",
+      "description": "Free open-source repository code-boilerplates by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/code-boilerplates",
+      "pages_url": "https://ram133.github.io/code-boilerplates/",
+      "updated_at": "2026-12-15T22:48:24Z"
+    },
+    {
+      "name": "devitils",
+      "description": "Free open-source repository devitils by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/devitils",
+      "pages_url": "https://ram133.github.io/devitils/",
+      "updated_at": "2026-12-15T22:48:16Z"
+    },
+    {
+      "name": "agent",
+      "description": "Free open-source repository agent by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/agent",
+      "pages_url": "https://ram133.github.io/agent/",
+      "updated_at": "2026-12-15T22:48:00Z"
+    },
+    {
+      "name": "api-vault",
+      "description": "Free open-source repository api-vault by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/api-vault",
+      "pages_url": "https://ram133.github.io/api-vault/",
+      "updated_at": "2026-12-15T22:47:49Z"
+    },
+    {
+      "name": "rayswallet",
+      "description": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"UTF-8\" />   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />   <title>Rays Wallet</title>   <meta name=\"theme-color\" content=\"#FFD700\" />   <style>     body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; margin: 0; padding: 2em; background: #fffbe6; color: #333; }     h1 { color: #ffaa00; }     button { padding: 1em; margin: 0.5em 0; font-size: 1em; background: #ffaa00; border: none; color: white; border-radius: 8px; width: 100%; cursor: pointer; }     input { padding: 0.8em; margin: 0.4em 0; width: 100%; box-sizing: border-box; border: 1px solid #ccc; border-radius: 5px; }     #address, #balance { font-weight: bold; word-break: break-all; margin-bottom: 1em; }   </style> </head> <body>   <h1>\ud83d\udd06 Rays Wallet</h1>   <p>Connected Wallet:</p>   <div id=\"address\">Not connected</div>   <p>RAYS Balance:</p>   <div id=\"balance\">--</div>    <button onclick=\"connectWallet()\">Connect Wallet</button>   <button onclick=\"getBalance()\">Check Balance</button>    <p>Send RAYS:</p>   <input type=\"text\" id=\"to\" placeholder=\"Recipient address\" />   <input type=\"number\" id=\"amount\" placeholder=\"Amount\" />   <button onclick=\"sendRays()\">Send</button>    <script src=\"https://cdnjs.cloudflare.com/ajax/libs/ethers/6.13.2/ethers.umd.min.js\"></script>   <script>     const raysAddress = \"REPLACE_WITH_DEPLOYED_CONTRACT\";     const abi = [       \"function balanceOf(address) view returns (uint256)\",       \"function transfer(address to, uint256 amount) returns (bool)\"     ];     let provider, signer, contract;      async function connectWallet() {       if (!window.ethereum) return alert(\"Web3 provider not detected.\");       provider = new ethers.BrowserProvider(window.ethereum);       signer = await provider.getSigner();       const userAddress = await signer.getAddress();       document.getElementById(\"address\").textContent = userAddress;       contract = new ethers.Contract(raysAddress, abi, signer);       await getBalance();     }      async function getBalance() {       if (!contract) return;       const user = await signer.getAddress();       const bal = await contract.balanceOf(user);       document.getElementById(\"balance\").textContent = ethers.formatUnits(bal, 18) + \" RAYS\";     }      async function sendRays() {       if (!contract) return alert(\"Connect wallet first.\");       const to = document.getElementById(\"to\").value;       const amountVal = document.getElementById(\"amount\").value;       if (!to || !amountVal) return alert(\"Check input fields.\");       try {         const parsedAmount = ethers.parseUnits(amountVal, 18);         const tx = await contract.transfer(to, parsedAmount);         await tx.wait();         alert(\"Sent!\");         await getBalance();       } catch (err) {         alert(\"Transaction failed: \" + err.message);       }     }   </script> </body> </html>",
+      "repo_url": "https://github.com/ram133/rayswallet",
+      "pages_url": "https://ram133.github.io/rayswallet/",
+      "updated_at": "2026-12-15T22:47:37Z"
+    },
+    {
+      "name": "Gemini",
+      "description": "Gemini is my favorite Google tool",
+      "repo_url": "https://github.com/ram133/Gemini",
+      "pages_url": "https://ram133.github.io/Gemini/",
+      "updated_at": "2026-12-15T22:47:12Z"
+    },
+    {
+      "name": "api",
+      "description": "Free open-source repository api by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/api",
+      "pages_url": "https://ram133.github.io/api/",
+      "updated_at": "2026-12-15T22:47:05Z"
+    },
+    {
+      "name": "cross-post-automation",
+      "description": "Free cross-posting automation - post once, share everywhere",
+      "repo_url": "https://github.com/ram133/cross-post-automation",
+      "pages_url": "https://ram133.github.io/cross-post-automation/",
+      "updated_at": "2026-12-15T22:46:58Z"
+    },
+    {
+      "name": "site-ui",
+      "description": "Free open-source repository site-ui by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/site-ui",
+      "pages_url": "https://ram133.github.io/site-ui/",
+      "updated_at": "2026-12-15T22:46:44Z"
+    },
+    {
+      "name": "site-api",
+      "description": "Free open-source repository site-api by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/site-api",
+      "pages_url": "https://ram133.github.io/site-api/",
+      "updated_at": "2026-12-15T22:46:36Z"
+    },
+    {
+      "name": "site-utils",
+      "description": "Free open-source repository site-utils by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/site-utils",
+      "pages_url": "https://ram133.github.io/site-utils/",
+      "updated_at": "2026-12-15T22:46:29Z"
+    },
+    {
+      "name": "site-assets",
+      "description": "Free open-source repository site-assets by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/site-assets",
+      "pages_url": "https://ram133.github.io/site-assets/",
+      "updated_at": "2026-12-15T22:46:20Z"
+    },
+    {
+      "name": "mcu_quantum_project",
+      "description": "Free open-source repository mcu_quantum_project by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/mcu_quantum_project",
+      "pages_url": "https://ram133.github.io/mcu_quantum_project/",
+      "updated_at": "2026-12-15T22:46:10Z"
+    },
+    {
+      "name": "fastgpt-cloud",
+      "description": "Free open-source repository fastgpt-cloud by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/fastgpt-cloud",
+      "pages_url": "https://ram133.github.io/fastgpt-cloud/",
+      "updated_at": "2026-12-15T22:45:59Z"
+    },
+    {
+      "name": "nocodb-cloud",
+      "description": "Free open-source repository nocodb-cloud by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/nocodb-cloud",
+      "pages_url": "https://ram133.github.io/nocodb-cloud/",
+      "updated_at": "2026-12-15T22:45:52Z"
+    },
+    {
+      "name": "AI",
+      "description": "AI",
+      "repo_url": "https://github.com/ram133/AI",
+      "pages_url": "https://ram133.github.io/AI/",
+      "updated_at": "2026-12-15T22:45:45Z"
+    },
+    {
+      "name": "MAX",
+      "description": "ImprovedMAX is a modular, phase\u2011based runtime system featuring Engine v6, a 25\u2011module stack, metadata expansion, a universal orchestrator, an orchestrator generator, and four GitHub Actions runtimes (A\u2013D) enabling single\u2011run, multi\u2011run, session logging, and full orchestration.  engine option a",
+      "repo_url": "https://github.com/ram133/MAX",
+      "pages_url": "https://ram133.github.io/MAX/",
+      "updated_at": "2026-12-15T22:45:38Z"
+    },
+    {
+      "name": "2509",
+      "description": "Free open-source repository 2509 by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/2509",
+      "pages_url": "https://ram133.github.io/2509/",
+      "updated_at": "2026-12-15T22:45:31Z"
+    },
+    {
+      "name": "guamcoin",
+      "description": "Free open-source repository guamcoin by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/guamcoin",
+      "pages_url": "https://ram133.github.io/guamcoin/",
+      "updated_at": "2026-12-15T22:45:23Z"
+    },
+    {
+      "name": "NEWS",
+      "description": "Free AI News Newsletter \u2014 curated AI updates, forever free, supported by product advertisements.",
+      "repo_url": "https://github.com/ram133/NEWS",
+      "pages_url": "https://ram133.github.io/NEWS/",
+      "updated_at": "2026-12-15T22:44:17Z"
+    },
+    {
+      "name": "open-webui-cloud",
+      "description": "Free open-source repository open-webui-cloud by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/open-webui-cloud",
+      "pages_url": "https://ram133.github.io/open-webui-cloud/",
+      "updated_at": "2026-12-15T22:44:01Z"
+    }
+  ]
+}
