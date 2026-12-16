@@ -1,0 +1,22 @@
+{
+  "version": "v2",
+  "owner": "Clifford Ray Hackett",
+  "contact": {
+    "email": "crh2509@icloud.com",
+    "phone": "671-IKNOWME",
+    "github": "ram133"
+  },
+  "payments": {
+    "paypal": "https://www.paypal.com/paypalme/crh2509",
+    "signal_mobilecoin": "Iknowme.08",
+    "digital_only": true,
+    "cost_tier": "free-only"
+  },
+  "endpoints": {
+    "hub_v2": "https://ram133.github.io/ram133/hub_v2.html",
+    "bundle_v2": "https://ram133.github.io/ram133/bundle_v2.html",
+    "promo_pack_v2": "https://ram133.github.io/ram133/promo_pack_v2.md",
+    "sitemap_v3": "https://ram133.github.io/ram133/sitemap_v3.xml",
+    "tools_catalog": "https://ram133.github.io/digital_factory/tools_catalog.html"
+  }
+}
