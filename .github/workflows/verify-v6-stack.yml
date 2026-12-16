@@ -35,14 +35,29 @@ jobs:
             "https://ram133.github.io/digital_factory/tools_catalog.html"
           )
           for u in "${URLS[@]}"; do
-            code=$(curl -s -m 20 --retry 5 --retry-delay 3 --retry-all-errors -o /dev/null -w "%{http_code}" -L "$u" || echo "ERR")
+            code="000"
+            for attempt in $(seq 1 12); do
+              code=$(curl -s -m 20 -o /dev/null -w "%{http_code}" -L "$u" || echo "ERR")
+              if [ "$code" = "200" ]; then
+                break
+              fi
+              echo "Attempt $attempt got $code for $u; waiting 5s..."
+              sleep 5
+            done
             echo "$code -> $u"
             test "$code" = "200"
           done
       - name: Check status_v7.json tokens
         run: |
           set -e
-          body=$(curl -s -m 20 --retry 5 --retry-delay 3 --retry-all-errors -L "https://ram133.github.io/ram133/status_v7.json")
+          body=""
+          for attempt in $(seq 1 12); do
+            body=$(curl -s -m 20 -L "https://ram133.github.io/ram133/status_v7.json" || true)
+            if echo "$body" | grep -q "crh2509"; then
+              break
+            fi
+            sleep 5
+          done
           for token in "crh2509" "Iknowme.08" "Clifford Ray Hackett" "671-IKNOWME" "promo_pack_v4.md" "hub_v4.html" "bundle_v4.html" "links_v6.txt" "sitemap_v7.xml"; do
             echo "$body" | grep -q "$token"
             echo "OK: $token"
