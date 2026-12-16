@@ -1,0 +1,28 @@
+{
+  "version": "v6",
+  "owner": "Clifford Ray Hackett",
+  "contact": {
+    "email": "crh2509@icloud.com",
+    "phone": "671-IKNOWME",
+    "github": "ram133"
+  },
+  "payments": {
+    "paypal": "https://www.paypal.com/paypalme/crh2509",
+    "signal_mobilecoin": "Iknowme.08",
+    "digital_only": true,
+    "cost_tier": "free-only"
+  },
+  "endpoints": {
+    "hub_v4": "https://ram133.github.io/ram133/hub_v4.html",
+    "bundle_v4": "https://ram133.github.io/ram133/bundle_v4.html",
+    "index_v4": "https://ram133.github.io/ram133/index_v4.html",
+    "index_v3": "https://ram133.github.io/ram133/index_v3.html",
+    "hub_v3": "https://ram133.github.io/ram133/hub_v3.html",
+    "bundle_v3": "https://ram133.github.io/ram133/bundle_v3.html",
+    "promo_pack_v3": "https://ram133.github.io/ram133/promo_pack_v3.md",
+    "status_v5": "https://ram133.github.io/ram133/status_v5.json",
+    "sitemap_v6": "https://ram133.github.io/ram133/sitemap_v6.xml",
+    "links_v5": "https://ram133.github.io/ram133/links_v5.txt",
+    "tools_catalog": "https://ram133.github.io/digital_factory/tools_catalog.html"
+  }
+}
