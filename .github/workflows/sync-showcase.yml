@@ -62,3 +62,9 @@ jobs:
             git commit -m "Auto-sync public repo showcase.json via GitHub Actions"
             git push
           fi
+
+      - name: Trigger GitHub Pages deploy workflow
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh workflow run pages.yml --repo ram133/ram133 || true

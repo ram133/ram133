@@ -19,6 +19,8 @@ jobs:
             "https://ram133.github.io/ram133/hub_v5.html"
             "https://ram133.github.io/ram133/bundle_v5.html"
             "https://ram133.github.io/ram133/promo_pack_v4.md"
+          "https://ram133.github.io/ram133/promo_pack_v5.md"
+          "https://ram133.github.io/ram133/showcase.json"
             "https://ram133.github.io/ram133/robots.txt"
             "https://ram133.github.io/ram133/status_v8.json"
             "https://ram133.github.io/ram133/sitemap_v8.xml"
@@ -66,4 +68,20 @@ jobs:
           for token in "crh2509" "Iknowme.08" "Clifford Ray Hackett" "671-IKNOWME" "hub_v5.html" "bundle_v5.html" "links_v7.txt" "sitemap_v8.xml"; do
             echo "$body" | grep -q "$token"
             echo "OK: $token"
+          done
+
+      - name: Check showcase.json fields and tokens
+        run: |
+          set -e
+          sbody=""
+          for attempt in $(seq 1 12); do
+            sbody=$(curl -s -m 20 -L "https://ram133.github.io/ram133/showcase.json" || true)
+            if echo "$sbody" | grep -q '"repo_count"'; then
+              break
+            fi
+            sleep 5
+          done
+          for stoken in "Clifford Ray Hackett" "crh2509" "671-IKNOWME" "digital_only" "free-only"; do
+            echo "$sbody" | grep -q "$stoken"
+            echo "SHOWCASE OK: $stoken"
           done
