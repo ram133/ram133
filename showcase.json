@@ -11,9 +11,16 @@
     "digital_only": true,
     "cost_tier": "free-only"
   },
-  "generated_utc": "2026-12-24T18:49:13Z",
+  "generated_utc": "2026-12-25T06:10:15Z",
   "repo_count": 55,
   "repositories": [
+    {
+      "name": "raylife",
+      "description": "Free open-source repository raylife by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/raylife",
+      "pages_url": "https://ram133.github.io/raylife/",
+      "updated_at": "2026-12-25T02:07:23Z"
+    },
     {
       "name": "max-git-system",
       "description": "A GitHub\u2011native system that auto\u2011generates, organizes, and updates modular files using a single orchestrator script. Designed for speed, clarity, and zero\u2011friction workflows, it turns the repo into a self\u2011maintaining engine that builds and evolves its own structure.",
@@ -111,13 +118,6 @@
       "repo_url": "https://github.com/ram133/flex-ai",
       "pages_url": "https://ram133.github.io/flex-ai/",
       "updated_at": "2026-12-15T23:50:11Z"
-    },
-    {
-      "name": "raylife",
-      "description": "Free open-source repository raylife by Clifford Ray Hackett",
-      "repo_url": "https://github.com/ram133/raylife",
-      "pages_url": "https://ram133.github.io/raylife/",
-      "updated_at": "2026-12-15T22:51:11Z"
     },
     {
       "name": "start-here",
