@@ -11,9 +11,30 @@
     "digital_only": true,
     "cost_tier": "free-only"
   },
-  "generated_utc": "2026-12-26T17:42:19Z",
-  "repo_count": 55,
+  "generated_utc": "2026-12-27T18:06:07Z",
+  "repo_count": 56,
   "repositories": [
+    {
+      "name": "open-webui-cloud",
+      "description": "Free open-source repository open-webui-cloud by Clifford Ray Hackett",
+      "repo_url": "https://github.com/ram133/open-webui-cloud",
+      "pages_url": "https://ram133.github.io/open-webui-cloud/",
+      "updated_at": "2026-12-27T14:21:43Z"
+    },
+    {
+      "name": "growth-os",
+      "description": "Free Digital Factory Growth OS \u2014 zero-cost hub for free tools, daily content, referrals, and organic discovery. Prime directive compliant.",
+      "repo_url": "https://github.com/ram133/growth-os",
+      "pages_url": "https://ram133.github.io/growth-os/",
+      "updated_at": "2026-12-27T08:32:28Z"
+    },
+    {
+      "name": "guammenbot",
+      "description": "Free Telegram U-Report style bot for Guam/Pacific youth \u2014 Cloudflare Workers + D1, points, Digital Factory redemption",
+      "repo_url": "https://github.com/ram133/guammenbot",
+      "pages_url": "https://ram133.github.io/guammenbot/",
+      "updated_at": "2026-12-26T23:24:31Z"
+    },
     {
       "name": "raylife",
       "description": "Free open-source repository raylife by Clifford Ray Hackett",
@@ -384,20 +405,6 @@
       "repo_url": "https://github.com/ram133/guamcoin",
       "pages_url": "https://ram133.github.io/guamcoin/",
       "updated_at": "2026-12-15T22:45:23Z"
-    },
-    {
-      "name": "NEWS",
-      "description": "Free AI News Newsletter \u2014 curated AI updates, forever free, supported by product advertisements.",
-      "repo_url": "https://github.com/ram133/NEWS",
-      "pages_url": "https://ram133.github.io/NEWS/",
-      "updated_at": "2026-12-15T22:44:17Z"
-    },
-    {
-      "name": "open-webui-cloud",
-      "description": "Free open-source repository open-webui-cloud by Clifford Ray Hackett",
-      "repo_url": "https://github.com/ram133/open-webui-cloud",
-      "pages_url": "https://ram133.github.io/open-webui-cloud/",
-      "updated_at": "2026-12-15T22:44:01Z"
     }
   ]
 }
