@@ -11,9 +11,16 @@
     "digital_only": true,
     "cost_tier": "free-only"
   },
-  "generated_utc": "2026-12-28T22:32:55Z",
+  "generated_utc": "2026-12-29T07:14:52Z",
   "repo_count": 56,
   "repositories": [
+    {
+      "name": "tribot",
+      "description": "Telegram streak/cards/notes bot on Cloudflare Workers + D1 (@ray1229bot)",
+      "repo_url": "https://github.com/ram133/tribot",
+      "pages_url": "https://ram133.github.io/tribot/",
+      "updated_at": "2026-12-29T00:57:25Z"
+    },
     {
       "name": "open-webui-cloud",
       "description": "Free open-source repository open-webui-cloud by Clifford Ray Hackett",
@@ -398,13 +405,6 @@
       "repo_url": "https://github.com/ram133/2509",
       "pages_url": "https://ram133.github.io/2509/",
       "updated_at": "2026-12-15T22:45:31Z"
-    },
-    {
-      "name": "guamcoin",
-      "description": "Free open-source repository guamcoin by Clifford Ray Hackett",
-      "repo_url": "https://github.com/ram133/guamcoin",
-      "pages_url": "https://ram133.github.io/guamcoin/",
-      "updated_at": "2026-12-15T22:45:23Z"
     }
   ]
 }
