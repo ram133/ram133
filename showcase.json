@@ -11,9 +11,23 @@
     "digital_only": true,
     "cost_tier": "free-only"
   },
-  "generated_utc": "2026-12-29T20:01:35Z",
+  "generated_utc": "2026-12-30T06:37:33Z",
   "repo_count": 56,
   "repositories": [
+    {
+      "name": "raysnews",
+      "description": "RAYS NEWS (@RaysNhewsBOT): community news submissions and daily voting for Guam & the Pacific. Top writer's daily score is doubled. Free Cloudflare Workers + D1.",
+      "repo_url": "https://github.com/ram133/raysnews",
+      "pages_url": "https://ram133.github.io/raysnews/",
+      "updated_at": "2026-12-30T04:12:21Z"
+    },
+    {
+      "name": "raysnewsbot",
+      "description": "Telegram bot for news article submissions, daily voting on best/most important article, and points system (author of winner gets score doubled). Free Cloudflare Workers + D1. @RaysNhewsBOT",
+      "repo_url": "https://github.com/ram133/raysnewsbot",
+      "pages_url": "https://ram133.github.io/raysnewsbot/",
+      "updated_at": "2026-12-30T04:06:20Z"
+    },
     {
       "name": "tribot",
       "description": "Telegram streak/cards/notes bot on Cloudflare Workers + D1 (@ray1229bot)",
@@ -391,20 +405,6 @@
       "repo_url": "https://github.com/ram133/AI",
       "pages_url": "https://ram133.github.io/AI/",
       "updated_at": "2026-12-15T22:45:45Z"
-    },
-    {
-      "name": "MAX",
-      "description": "ImprovedMAX is a modular, phase\u2011based runtime system featuring Engine v6, a 25\u2011module stack, metadata expansion, a universal orchestrator, an orchestrator generator, and four GitHub Actions runtimes (A\u2013D) enabling single\u2011run, multi\u2011run, session logging, and full orchestration.  engine option a",
-      "repo_url": "https://github.com/ram133/MAX",
-      "pages_url": "https://ram133.github.io/MAX/",
-      "updated_at": "2026-12-15T22:45:38Z"
-    },
-    {
-      "name": "2509",
-      "description": "Free open-source repository 2509 by Clifford Ray Hackett",
-      "repo_url": "https://github.com/ram133/2509",
-      "pages_url": "https://ram133.github.io/2509/",
-      "updated_at": "2026-12-15T22:45:31Z"
     }
   ]
 }
