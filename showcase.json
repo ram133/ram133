@@ -11,9 +11,16 @@
     "digital_only": true,
     "cost_tier": "free-only"
   },
-  "generated_utc": "2027-01-02T06:30:54Z",
+  "generated_utc": "2027-01-02T18:28:03Z",
   "repo_count": 56,
   "repositories": [
+    {
+      "name": "affiliates",
+      "description": "Free-tier affiliate API discovery toolkit: Telegram Stars + Shopee AMS, ROI sync, reinvestment budget",
+      "repo_url": "https://github.com/ram133/affiliates",
+      "pages_url": "https://ram133.github.io/affiliates/",
+      "updated_at": "2027-01-02T09:24:10Z"
+    },
     {
       "name": "raysnews",
       "description": "RAYS NEWS (@RaysNhewsBOT): community news submissions and daily voting for Guam & the Pacific. Top writer's daily score is doubled. Free Cloudflare Workers + D1.",
@@ -398,13 +405,6 @@
       "repo_url": "https://github.com/ram133/nocodb-cloud",
       "pages_url": "https://ram133.github.io/nocodb-cloud/",
       "updated_at": "2026-12-15T22:45:52Z"
-    },
-    {
-      "name": "AI",
-      "description": "AI",
-      "repo_url": "https://github.com/ram133/AI",
-      "pages_url": "https://ram133.github.io/AI/",
-      "updated_at": "2026-12-15T22:45:45Z"
     }
   ]
 }
